@@ -1,0 +1,19 @@
+{
+    "53114269": {
+        "1178349180": {
+            "0": {
+                "osmid": [
+                    1027523828,
+                    62412687
+                ],
+                "highway": "unclassified",
+                "lanes": "2",
+                "maxspeed": "20 mph",
+                "name": "Union Street",
+                "oneway": false,
+                "reversed": false,
+                "length": 47.60704157256906,
+                "geometry": "slfjsd"}
+            }
+        }
+    }
