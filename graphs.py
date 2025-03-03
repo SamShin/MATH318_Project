@@ -34,6 +34,6 @@ class Graph():
 
     def plot_graph(self, size: tuple[int, int], node):
         fig, ax = plt.subplots(figsize = size)
-        ox.plot_graph(self._G, ax=ax, node_color="red", edge_color="black", node_size=30, edge_linewidth=1)
+        ox.plot_graph(self._g, ax=ax, node_color="red", edge_color="black", node_size=30, edge_linewidth=1)
         plt.show()
 
